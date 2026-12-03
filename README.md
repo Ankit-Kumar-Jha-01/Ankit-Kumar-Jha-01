@@ -128,6 +128,14 @@ AI-powered business analytics system that detects unusual KPI changes and invest
 
 ---
 
+## 🎥 Extracting Knowledge from Live Video (RAG)
+
+RAG-based system that turns a video into a searchable knowledge base. Users can ask questions about the video and get answers with timestamps.
+
+**Tech:** Python • Faster-Whisper • Gemini API • Sentence Transformers • NumPy • Streamlit
+
+---
+
 ## ✈️ British Airways Customer Booking Prediction
 
 Machine learning project predicting customer booking completion and evaluating model performance using classification metrics.
